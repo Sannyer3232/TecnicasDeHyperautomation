@@ -1,1 +1,1 @@
-Pasta destinada às atividades da Semana 04 da disciplina de Hyperautomation
+Pasta destinada às atividades da Semana 0 da disciplina de Hyperautomation

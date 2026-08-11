@@ -1,1 +1,23 @@
-.venv
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+
+# Arquivos de Configuração e Credenciais Sensíveis
+.env
+*.env
+src/.env
+credentials.json
+src/credentials.json
+credential.json
+token.json
+src/token.json
+credentials*.json
+token*.json
+
+# Python Cache e Arquivos Temporários
+__pycache__/
+*.pyc
+*.pyo
+~$*.xlsx
+~$*.docx
